@@ -1,0 +1,36 @@
+{
+  "name": "halo-qatest",
+  "version": "1.0.0",
+  "description": "QA Automation test suite using Playwright and TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:ui:all": "npx playwright test tests/ui/",
+    "test:login": "npx playwright test tests/ui/login.spec.ts",
+    "test:purchase": "npx playwright test tests/ui/purchase.spec.ts",
+    "test:api": "npx playwright test tests/api/",
+    "test:api:products": "npx playwright test tests/api/products-api.spec.ts",
+    "report": "npx playwright show-report",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "qa",
+    "automation",
+    "testing",
+    "e2e"
+  ],
+  "author": "Julian Schirmer",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0",
+    "ajv": "^8.18.0"
+  }
+}
